@@ -50,11 +50,3 @@ The lexicographically smallest beautiful substring with length 2 is the substrin
 <strong>Output:</strong> &quot;&quot;
 <strong>Explanation:</strong> There are no beautiful substrings in this example.
 </pre>
-
-<p>&nbsp;</p>
-<p><strong>Constraints:</strong></p>
-
-<ul>
-	<li><code>1 &lt;= s.length &lt;= 100</code></li>
-	<li><code>1 &lt;= k &lt;= s.length</code></li>
-</ul>
