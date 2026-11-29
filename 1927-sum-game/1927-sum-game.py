@@ -8,5 +8,4 @@ class Solution:
         q_left = num[:half].count('?')
         q_right = num[half:].count('?')
 
-        # Bob wins iff: 2 * (sum_right - sum_left) == 9 * (q_left - q_right)
         return 2 * (sum_right - sum_left) != 9 * (q_left - q_right)
