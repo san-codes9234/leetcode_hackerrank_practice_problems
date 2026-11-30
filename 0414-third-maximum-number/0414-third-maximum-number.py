@@ -9,7 +9,7 @@ class Solution:
                 continue
 
             if first is None or num > first:
-                third = second
+                third = first
                 second = first
                 first = num
             elif second is None or num > second:
